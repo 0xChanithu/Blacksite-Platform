@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Blacksite-Platform
 =======
 # BLACKSITE: 15 — Immersive First-Person Cybersecurity CTF
@@ -159,3 +160,6 @@ This application is designed as an interactive first-person proof-of-concept and
 
 MIT © 2026 BLACKSITE: 15 Team. Created for cybersecurity education and immersive puzzle gaming.
 >>>>>>> 55c7f54 (first commit)
+=======
+# Blacksite-Platform
+>>>>>>> fedfb2bb6c08d0beb07c9e67964bd63858cd5e03
